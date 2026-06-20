@@ -1,0 +1,26 @@
+/* Full-screen video background */
+#weatherVideo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    z-index: -1;
+}
+
+/* Keep your app above the video */
+.container {
+    position: relative;
+    z-index: 1;
+}
+
+/* Optional: center the app */
+body {
+    background-color: aquamarine;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
